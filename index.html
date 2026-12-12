@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard | IkmaliyaSport</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header-isi">
+      <a href="index.html" class="logo">Ikmaliya<span>Sport</span></a>
+      <button class="tombol-menu" id="tombolMenu" type="button" aria-label="Buka menu">☰</button>
+      <nav class="navigasi" id="navigasi">
+        <a href="index.html" class="aktif">Dashboard</a>
+        <a href="produk.html">Produk & Stok</a>
+        <a href="transaksi.html">Transaksi</a>
+        <a href="laporan.html">Laporan</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <p class="hero-label">Ready to Move? Let's Get Your Gear!</p>
+      <h1>Temukan perlengkapan olahraga favoritmu dengan pilihan produk keren, berkualitas, dan harga bersahabat!</h1>
+      <p>Pilih gear favoritmu, tunjukkan gaya terbaikmu, dan let's make every move count!</p>
+      <a href="transaksi.html" class="btn btn-aksen">+ Transaksi Baru</a>
+    </section>
+
+    <section class="grid-statistik" aria-label="Ringkasan toko">
+      <article class="kartu statistik">
+        <h2>Jenis Produk</h2>
+        <p id="totalProduk">0</p>
+      </article>
+      <article class="kartu statistik">
+        <h2>Total Stok</h2>
+        <p id="totalStok">0</p>
+      </article>
+      <article class="kartu statistik">
+        <h2>Transaksi Hari Ini</h2>
+        <p id="transaksiHariIni">0</p>
+      </article>
+      <article class="kartu statistik">
+        <h2>Omzet Hari Ini</h2>
+        <p id="omzetHariIni">Rp0</p>
+      </article>
+    </section>
+
+    <div class="grid-dua">
+      <section class="kartu">
+        <h2>Penjualan 7 Hari Terakhir</h2>
+        <div class="grafik" id="grafik"></div>
+      </section>
+
+      <aside class="kartu">
+        <h2>Peringatan Stok Menipis</h2>
+        <ul class="daftar" id="stokMenipis"></ul>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 IkmaliyaSport </p>
+  </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

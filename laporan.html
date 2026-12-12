@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Laporan | IkmaliyaSport</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header-isi">
+      <a href="index.html" class="logo">Ikmaliya<span>Sport</span></a>
+      <button class="tombol-menu" id="tombolMenu" type="button" aria-label="Buka menu">☰</button>
+      <nav class="navigasi" id="navigasi">
+        <a href="index.html">Dashboard</a>
+        <a href="produk.html">Produk & Stok</a>
+        <a href="transaksi.html">Transaksi</a>
+        <a href="laporan.html" class="aktif">Laporan</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1 class="judul-halaman">Laporan Penjualan</h1>
+
+    <section class="kartu">
+      <form id="formFilter" class="filter" novalidate>
+        <label>Dari Tanggal
+          <input type="date" id="dari">
+        </label>
+        <label>Sampai Tanggal
+          <input type="date" id="sampai">
+        </label>
+        <button type="submit" class="btn">Tampilkan</button>
+        <button type="button" class="btn btn-garis" id="reset">Reset</button>
+        <button type="button" class="btn btn-garis" id="unduh">Unduh CSV</button>
+        <button type="button" class="btn btn-garis" id="cetak">Cetak</button>
+      </form>
+      <small class="error" id="errorFilter"></small>
+    </section>
+
+    <section class="grid-statistik" aria-label="Ringkasan laporan">
+      <article class="kartu statistik">
+        <h2>Jumlah Transaksi</h2>
+        <p id="jumlahTransaksi">0</p>
+      </article>
+      <article class="kartu statistik">
+        <h2>Barang Terjual</h2>
+        <p id="jumlahBarang">0</p>
+      </article>
+      <article class="kartu statistik">
+        <h2>Total Pendapatan</h2>
+        <p id="pendapatan">Rp0</p>
+      </article>
+      <article class="kartu statistik">
+        <h2>Produk Terlaris</h2>
+        <p id="terlaris">-</p>
+      </article>
+    </section>
+
+    <section class="kartu">
+      <h2>Riwayat Transaksi</h2>
+      <div class="tabel-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>No. Nota</th>
+              <th>Tanggal</th>
+              <th>Pelanggan</th>
+              <th>Barang</th>
+              <th>Total</th>
+            </tr>
+          </thead>
+          <tbody id="tabelLaporan"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 IkmaliyaSport </p>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

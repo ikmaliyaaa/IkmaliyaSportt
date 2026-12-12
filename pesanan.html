@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pesanan | IkmaliyaSport</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header-isi">
+      <a href="index.html" class="logo">Ikmaliya<span>Sport</span></a>
+      <button class="tombol-menu" id="tombolMenu" type="button" aria-label="Buka menu">☰</button>
+      <nav class="navigasi" id="navigasi"></nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1 class="judul-halaman">Pesanan Masuk</h1>
+
+    <div class="filter">
+      <select id="filterStatus" aria-label="Filter status">
+        <option value="">Semua Status</option>
+        <option>Menunggu</option>
+        <option>Selesai</option>
+        <option>Dibatalkan</option>
+      </select>
+    </div>
+
+    <section id="daftarPesanan" class="daftar-pesanan" aria-label="Daftar pesanan"></section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 IkmaliyaSport </p>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

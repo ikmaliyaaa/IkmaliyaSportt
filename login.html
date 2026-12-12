@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Masuk | IkmaliyaSport</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="halaman-login">
+  <main class="login-wrap">
+    <section class="kartu login-kartu">
+      <a href="login.html" class="logo">Ikmaliya<span>Sport</span></a>
+      <p class="login-sub">Inventory & Sales Management</p>
+
+      <div class="tab-login">
+        <button type="button" class="aktif" id="tabLogin">Masuk</button>
+        <button type="button" id="tabDaftar">Daftar</button>
+      </div>
+
+      <form id="formLogin" novalidate>
+        <label>Username
+          <input type="text" id="loginUser" autocomplete="username">
+          <small class="error" id="errorLoginUser"></small>
+        </label>
+        <label>Password
+          <input type="password" id="loginPass" autocomplete="current-password">
+          <small class="error" id="errorLoginPass"></small>
+        </label>
+        <small class="error" id="errorLogin"></small>
+        <button type="submit" class="btn btn-penuh">Masuk</button>
+      </form>
+
+      <form id="formDaftar" novalidate style="display:none">
+        <label>Nama Lengkap
+          <input type="text" id="daftarNama">
+          <small class="error" id="errorDaftarNama"></small>
+        </label>
+        <label>Username
+          <input type="text" id="daftarUser" autocomplete="off">
+          <small class="error" id="errorDaftarUser"></small>
+        </label>
+        <label>Password
+          <input type="password" id="daftarPass" autocomplete="new-password">
+          <small class="error" id="errorDaftarPass"></small>
+        </label>
+        <label>Ulangi Password
+          <input type="password" id="daftarUlang" autocomplete="new-password">
+          <small class="error" id="errorDaftarUlang"></small>
+        </label>
+        <button type="submit" class="btn btn-penuh">Buat Akun Customer</button>
+      </form>
+
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 IkmaliyaSport</p>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

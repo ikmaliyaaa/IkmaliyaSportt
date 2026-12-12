@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Produk & Stok | IkmaliyaSport</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header-isi">
+      <a href="index.html" class="logo">Ikmaliya<span>Sport</span></a>
+      <button class="tombol-menu" id="tombolMenu" type="button" aria-label="Buka menu">☰</button>
+      <nav class="navigasi" id="navigasi">
+        <a href="index.html">Dashboard</a>
+        <a href="produk.html" class="aktif">Produk & Stok</a>
+        <a href="transaksi.html">Transaksi</a>
+        <a href="laporan.html">Laporan</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1 class="judul-halaman">Produk & Stok</h1>
+
+    <section class="kartu">
+      <h2 id="judulForm">Tambah Produk</h2>
+      <form id="formProduk" class="form-grid" novalidate>
+        <input type="hidden" id="idProduk">
+        <label>Kode Produk
+          <input type="text" id="kode" placeholder="Contoh: BL">
+          <small class="error" id="errorKode"></small>
+        </label>
+        <label>Nama Produk
+          <input type="text" id="nama" placeholder="Contoh: Bola Voli">
+          <small class="error" id="errorNama"></small>
+        </label>
+        <label>Kategori
+          <select id="kategori">
+            <option value="">-- Pilih --</option>
+            <option>Bola</option>
+            <option>Raket</option>
+            <option>Sepatu</option>
+            <option>Pakaian</option>
+            <option>Fitness</option>
+            <option>Aksesoris</option>
+          </select>
+          <small class="error" id="errorKategori"></small>
+        </label>
+        <label>Harga (Rp)
+          <input type="number" id="harga" min="1">
+          <small class="error" id="errorHarga"></small>
+        </label>
+        <label>Stok
+          <input type="number" id="stok" min="0">
+          <small class="error" id="errorStok"></small>
+        </label>
+        <label>Batas Stok Minimum
+          <input type="number" id="stokMin" min="0">
+          <small class="error" id="errorStokMin"></small>
+        </label>
+        <div class="aksi-form">
+          <button type="submit" class="btn">Simpan Produk</button>
+          <button type="button" class="btn btn-garis" id="tombolBatal">Batal</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="kartu">
+      <h2>Daftar Barang</h2>
+      <div class="filter">
+        <input type="search" id="cari" placeholder="Cari nama atau kode..." aria-label="Cari produk">
+        <select id="filterKategori" aria-label="Filter kategori">
+          <option value="">Semua Kategori</option>
+          <option>Bola</option>
+          <option>Raket</option>
+          <option>Sepatu</option>
+          <option>Pakaian</option>
+          <option>Fitness</option>
+          <option>Aksesoris</option>
+        </select>
+      </div>
+      <div class="tabel-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Kode</th>
+              <th>Nama</th>
+              <th>Kategori</th>
+              <th>Harga</th>
+              <th>Stok</th>
+              <th>Aksi</th>
+            </tr>
+          </thead>
+          <tbody id="tabelProduk"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 IkmaliyaSport </p>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

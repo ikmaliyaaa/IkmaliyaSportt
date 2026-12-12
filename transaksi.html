@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Transaksi | IkmaliyaSport</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header-isi">
+      <a href="index.html" class="logo">Ikmaliya<span>Sport</span></a>
+      <button class="tombol-menu" id="tombolMenu" type="button" aria-label="Buka menu">☰</button>
+      <nav class="navigasi" id="navigasi"></nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1 class="judul-halaman">Transaksi Penjualan</h1>
+
+    <div class="grid-dua">
+      <section>
+        <div class="filter">
+          <input type="search" id="cariKatalog" placeholder="Cari produk..." aria-label="Cari produk">
+        </div>
+        <div class="grid-produk" id="katalog"></div>
+      </section>
+
+      <aside class="kartu">
+        <h2>Keranjang</h2>
+        <ul class="daftar" id="keranjang"></ul>
+        <p class="total">Total <strong id="totalBelanja">Rp0</strong></p>
+
+        <form id="formBayar" novalidate>
+          <label>Nama Pelanggan
+            <input type="text" id="pelanggan">
+            <small class="error" id="errorPelanggan"></small>
+          </label>
+
+          <fieldset class="pilihan">
+            <legend>Metode Pembayaran</legend>
+            <label class="radio"><input type="radio" name="carabayar" value="tunai" checked> Tunai</label>
+            <label class="radio"><input type="radio" name="carabayar" value="qris"> QRIS</label>
+            <label class="radio"><input type="radio" name="carabayar" value="transfer"> Transfer Bank</label>
+          </fieldset>
+
+          <div id="panelBayar" class="panel-bayar"></div>
+
+          <div id="blokKasir">
+            <label>Uang Dibayar (Rp)
+              <input type="number" id="bayar" min="0">
+              <small class="error" id="errorBayar"></small>
+            </label>
+            <p class="total">Kembalian <strong id="kembalian">Rp0</strong></p>
+          </div>
+
+          <button type="submit" class="btn btn-penuh" id="tombolBayar">Proses Pembayaran</button>
+        </form>
+      </aside>
+    </div>
+  </main>
+
+  <div class="modal" id="modalStruk">
+    <section class="modal-isi">
+      <h2>Struk Pembelian</h2>
+      <div id="isiStruk"></div>
+      <button type="button" class="btn btn-penuh" id="tutupStruk">Selesai</button>
+    </section>
+  </div>
+
+  <footer class="footer">
+    <p>&copy; 2026 IkmaliyaSport </p>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
